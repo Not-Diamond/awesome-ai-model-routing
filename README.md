@@ -21,6 +21,7 @@ A curated list of awesome solutions and research in AI model routing. Other awes
 - [RouteLLM](https://github.com/lm-sys/RouteLLM/tree/main)*: RouteLLM is a framework for serving and evaluating LLM routers.
 - [Semantic Router](https://github.com/aurelio-labs/semantic-router)*: Route inputs to different models using semantic embeddings.
 - [Unify](https://unify.ai/): Improve quality, cost and speed by routing to the perfect model and provider for each individual prompt.
+- [Weflayr](https://weflayr.com/): Benchmarks candidate models on your own past calls, then routes each new call to the model that performed best on similar calls.
 
 ## AI model routing papers
 
