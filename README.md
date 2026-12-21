@@ -9,6 +9,7 @@ A curated list of awesome solutions and research in AI model routing. Other awes
 ## Intelligent AI model routing
 
 *Open-source tools and software solutions for AI model routing (ordered alphabetically). `*` indicates that an entry is open source.*
+- [Manifest](https://github.com/mnfst/llm-gateway)*: Open-source LLM router that directs requests to a default tier of one model with up to five fallbacks or a custom tier selected by request headers.
 
 - [Martian](https://www.withmartian.com/): Dynamically routes requests to the best LLM in real-time.
 - [Neutrino AI](https://www.neutrinoapp.com/): Intelligently route queries to the best-suited LLM for the prompt.
